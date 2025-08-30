@@ -1,0 +1,85 @@
+[
+  {
+    "subject_id": "ict_hsc",
+    "subject_name": "Lecture HSC ICT",
+    "image_url": "https://s3.amazonaws.com/brritto/ict/images/lecture_hsc_ict.png",
+    "sections": [
+      {
+        "section_id": "board_q",
+        "section_name": "Board Questions",
+        "image_url": "https://s3.amazonaws.com/brritto/ict/images/board_q.png",
+        "categories": [
+          {
+            "category_id": "creative_2023",
+            "category_name": "সৃজনশীল প্রশ্ন - 2023",
+            "image_url": "https://s3.amazonaws.com/brritto/ict/images/creative_2023.png",
+            "files": [
+              {
+                "id": "ict_board_q_long_2023",
+                "title": "Creative Questions",
+                "url": "https://s3.eu-north-1.amazonaws.com/dev-inno-notice/2025/05/21/b89d395d-03cc-489d-a738-894061d01bc1-Linked_Question_SRS%20%28V-1.1%29%20%281%29.pdf"
+              }
+            ]
+          },
+          {
+            "category_id": "mcq_2023",
+            "category_name": "বহুনির্বাচনি প্রশ্ন - 2023",
+            "image_url": "https://s3.amazonaws.com/brritto/ict/images/mcq_2023.png",
+            "files": [
+              {
+                "id": "ict_board_q_mcq_2023",
+                "title": "MCQ Questions",
+                "url": "https://s3.eu-north-1.amazonaws.com/dev-inno-notice/2025/05/19/45fd75f4-f9c5-4a2f-b34d-a8ba09f058d2-payment-invoice.pdf"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "sesip_q",
+        "section_name": "SESIP Questions",
+        "image_url": "https://s3.amazonaws.com/brritto/ict/images/sesip_q.png",
+        "categories": [
+          {
+            "category_id": "sesip_2022",
+            "category_name": "SESIP প্রশ্ন - 2022",
+            "image_url": "https://s3.amazonaws.com/brritto/ict/images/sesip_2022.png",
+            "files": [
+              {
+                "id": "ict_sesip_2022",
+                "title": "SESIP 2022",
+                "url": "https://s3.eu-north-1.amazonaws.com/dev-inno-notice/2025/05/19/5795fade-d3d4-482a-ac8e-a94320c2a3fe-payment-invoice%20%281%29.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "subject_id": "ict_college",
+    "subject_name": "College ICT",
+    "image_url": "https://s3.amazonaws.com/brritto/ict/images/college_ict.png",
+    "sections": [
+      {
+        "section_id": "model_q",
+        "section_name": "Model Questions",
+        "image_url": "https://s3.amazonaws.com/brritto/ict/images/model_q.png",
+        "categories": [
+          {
+            "category_id": "set_1",
+            "category_name": "Model Question Set 1",
+            "image_url": "https://s3.amazonaws.com/brritto/ict/images/model_set_1.png",
+            "files": [
+              {
+                "id": "ict_model_1",
+                "title": "Model Question",
+                "url": "https://s3.eu-north-1.amazonaws.com/dev-inno-notice/2025/04/24/dfda55dc-66d8-4fdc-878d-cf3038b572e4-Payment%20History%2C%20Refund%20%26%20Invoice_SRS_V%201.1.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
